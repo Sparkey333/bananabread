@@ -1,0 +1,201 @@
+{
+  "studio": {
+    "name": "BananaBread Premium Studio",
+    "version": "1.0.0",
+    "tier": "highest",
+    "created": "2026-07-11T07:48:00Z",
+    "updated": "2026-07-11T07:51:30.894Z",
+    "lastAutomation": "2026-07-11T07:51:30.894Z"
+  },
+  "projects": [
+    {
+      "id": "pulse-arena",
+      "name": "Pulse Arena",
+      "kind": "competitive-fps",
+      "tier": "premium-highest",
+      "tagline": "Ranked deathmatch forged from Sauerbraten steel.",
+      "path": "games/pulse-arena",
+      "entry": "games/pulse-arena/index.html",
+      "status": "shipping",
+      "phase": "gold",
+      "progress": 94,
+      "health": 98,
+      "pulse": 90,
+      "price": 29.99,
+      "sku": "BB-PULSE-ARENA-PREMIUM",
+      "milestones": [
+        {
+          "id": "m1",
+          "title": "Core arena loop",
+          "done": true
+        },
+        {
+          "id": "m2",
+          "title": "Weapon roster + HUD",
+          "done": true
+        },
+        {
+          "id": "m3",
+          "title": "Bot rivals + scoring",
+          "done": true
+        },
+        {
+          "id": "m4",
+          "title": "Store packaging",
+          "done": true
+        },
+        {
+          "id": "m5",
+          "title": "Live ops pulse hooks",
+          "done": false
+        }
+      ],
+      "tasks": [
+        {
+          "id": "t1",
+          "title": "Balance chaingun DPS",
+          "status": "done",
+          "owner": "combat"
+        },
+        {
+          "id": "t2",
+          "title": "Ship ranked ladder UI",
+          "status": "in_progress",
+          "owner": "ux"
+        },
+        {
+          "id": "t3",
+          "title": "Store listing assets",
+          "status": "in_progress",
+          "owner": "marketing"
+        }
+      ]
+    },
+    {
+      "id": "rift-runner",
+      "name": "Rift Runner",
+      "kind": "corridor-action",
+      "tier": "premium-highest",
+      "tagline": "Sprint the fracture. Empty the magazine.",
+      "path": "games/rift-runner",
+      "entry": "games/rift-runner/index.html",
+      "status": "shipping",
+      "phase": "gold",
+      "progress": 91,
+      "health": 95,
+      "pulse": 93,
+      "price": 24.99,
+      "sku": "BB-RIFT-RUNNER-PREMIUM",
+      "milestones": [
+        {
+          "id": "m1",
+          "title": "Endless rift corridor",
+          "done": true
+        },
+        {
+          "id": "m2",
+          "title": "Weapon pickup cadence",
+          "done": true
+        },
+        {
+          "id": "m3",
+          "title": "Combo + distance scoring",
+          "done": true
+        },
+        {
+          "id": "m4",
+          "title": "Premium skin pass",
+          "done": true
+        },
+        {
+          "id": "m5",
+          "title": "Leaderboard sync",
+          "done": false
+        }
+      ],
+      "tasks": [
+        {
+          "id": "t1",
+          "title": "Tune spawn density",
+          "status": "done",
+          "owner": "design"
+        },
+        {
+          "id": "t2",
+          "title": "Polish parallax layers",
+          "status": "done",
+          "owner": "art"
+        },
+        {
+          "id": "t3",
+          "title": "Checkout flow QA",
+          "status": "in_progress",
+          "owner": "qa"
+        }
+      ]
+    },
+    {
+      "id": "siege-protocol",
+      "name": "Siege Protocol",
+      "kind": "tactical-objective",
+      "tier": "premium-highest",
+      "tagline": "Hold the vault. Breach the protocol.",
+      "path": "games/siege-protocol",
+      "entry": "games/siege-protocol/index.html",
+      "status": "shipping",
+      "phase": "gold",
+      "progress": 89,
+      "health": 92,
+      "pulse": 87,
+      "price": 34.99,
+      "sku": "BB-SIEGE-PROTOCOL-PREMIUM",
+      "milestones": [
+        {
+          "id": "m1",
+          "title": "Capture / defend loop",
+          "done": true
+        },
+        {
+          "id": "m2",
+          "title": "Loadout + roles",
+          "done": true
+        },
+        {
+          "id": "m3",
+          "title": "Wave escalation",
+          "done": true
+        },
+        {
+          "id": "m4",
+          "title": "Premium briefing UI",
+          "done": true
+        },
+        {
+          "id": "m5",
+          "title": "Season pass hooks",
+          "done": false
+        }
+      ],
+      "tasks": [
+        {
+          "id": "t1",
+          "title": "Vault timer balance",
+          "status": "done",
+          "owner": "design"
+        },
+        {
+          "id": "t2",
+          "title": "Role kit icons",
+          "status": "in_progress",
+          "owner": "art"
+        },
+        {
+          "id": "t3",
+          "title": "Store page copy",
+          "status": "in_progress",
+          "owner": "marketing"
+        }
+      ]
+    }
+  ]
+}

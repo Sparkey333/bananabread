@@ -1,0 +1,4 @@
+
+# Premium studio build artifacts
+dist/
+studio/node_modules/

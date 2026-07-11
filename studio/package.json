@@ -1,0 +1,72 @@
+{
+  "name": "bananabread-premium-studio",
+  "version": "1.0.0",
+  "description": "DMG desktop shell for developing, pulsing, and shipping three BananaBread premium games",
+  "main": "electron/main.js",
+  "author": "BananaBread Premium Studio",
+  "license": "Zlib",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "studio:web": "node scripts/serve.js",
+    "automate": "node scripts/automate.js",
+    "pulse": "node scripts/pulse-report.js",
+    "package:dir": "electron-builder --dir",
+    "package:dmg": "electron-builder --mac dmg",
+    "package:linux": "electron-builder --linux AppImage",
+    "package:all": "node scripts/package-studio.js"
+  },
+  "build": {
+    "appId": "studio.bananabread.premium",
+    "productName": "BananaBread Premium Studio",
+    "copyright": "Copyright © BananaBread authors / Premium Studio",
+    "directories": {
+      "output": "../dist/studio-dmg",
+      "buildResources": "packaging"
+    },
+    "files": [
+      "electron/**/*",
+      "app/**/*",
+      "data/**/*",
+      "scripts/**/*",
+      "../games/**/*",
+      "../assets/**/*"
+    ],
+    "extraResources": [
+      {
+        "from": "../games",
+        "to": "games"
+      },
+      {
+        "from": "../assets",
+        "to": "assets"
+      },
+      {
+        "from": "data",
+        "to": "data"
+      }
+    ],
+    "mac": {
+      "category": "public.app-category.developer-tools",
+      "target": ["dmg"],
+      "icon": "packaging/icon.png"
+    },
+    "dmg": {
+      "title": "BananaBread Premium Studio",
+      "background": "packaging/dmg-background.png",
+      "contents": [
+        { "x": 140, "y": 200, "type": "file" },
+        { "x": 400, "y": 200, "type": "link", "path": "/Applications" }
+      ],
+      "window": { "width": 540, "height": 380 }
+    },
+    "linux": {
+      "target": ["AppImage"],
+      "category": "Development"
+    }
+  },
+  "devDependencies": {
+    "electron": "^33.2.0",
+    "electron-builder": "^25.1.8"
+  }
+}

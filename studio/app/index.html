@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>BananaBread Premium Studio — Project Manager</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/studio.css" />
+</head>
+<body>
+  <div class="atmosphere" aria-hidden="true"></div>
+  <header class="mast">
+    <div>
+      <p class="eyebrow">BananaBread Premium Studio</p>
+      <h1>Project Manager</h1>
+    </div>
+    <div class="mast-actions">
+      <button id="btnRefresh" type="button">Refresh Pulse</button>
+      <button id="btnAutomate" type="button" class="primary">Run Automation</button>
+      <a class="ghost" href="store.html">Storefront</a>
+    </div>
+  </header>
+
+  <section class="vitals">
+    <article class="vital">
+      <span>Studio Health</span>
+      <strong id="studioHealth">—</strong>
+      <div class="meter"><i id="healthMeter"></i></div>
+    </article>
+    <article class="vital">
+      <span>Live Pulse</span>
+      <strong id="studioPulse">—</strong>
+      <div class="meter pulse"><i id="pulseMeter"></i></div>
+    </article>
+    <article class="vital">
+      <span>Ship Readiness</span>
+      <strong id="shipReady">—</strong>
+      <div class="meter"><i id="shipMeter"></i></div>
+    </article>
+    <article class="vital">
+      <span>Catalog Value</span>
+      <strong id="catalogValue">—</strong>
+      <small>3 premium SKUs</small>
+    </article>
+  </section>
+
+  <section class="layout">
+    <div>
+      <div class="section-head">
+        <h2>Premium Titles</h2>
+        <p>Highest-tier games ready to ship, sell, and operate.</p>
+      </div>
+      <div id="projectGrid" class="project-grid"></div>
+    </div>
+    <aside class="side">
+      <div class="panel">
+        <h3>Automation Log</h3>
+        <ul id="autoLog"></ul>
+      </div>
+      <div class="panel">
+        <h3>Live Session Pulse</h3>
+        <div id="sessionPulse" class="session-list"></div>
+      </div>
+      <div class="panel">
+        <h3>Pipeline</h3>
+        <ol id="pipeline" class="pipeline"></ol>
+      </div>
+    </aside>
+  </section>
+
+  <section class="preview-dock">
+    <div class="section-head">
+      <h2>Linked Playtest</h2>
+      <p>Open a title inside the studio shell. Pulse events stream back here.</p>
+    </div>
+    <div class="tabs" id="gameTabs"></div>
+    <iframe id="gameFrame" title="Game preview" src="about:blank"></iframe>
+  </section>
+
+  <footer class="foot">
+    <span>DMG app stores development state under <code>studio/data</code></span>
+    <span id="clock"></span>
+  </footer>
+
+  <script src="js/studio.js"></script>
+</body>
+</html>
