@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>BananaBread Premium — Storefront</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #060d12;
+      --ink: #eef5f8;
+      --muted: #8aa0ae;
+      --accent: #3de0c5;
+      --gold: #f0b429;
+      --font-display: "Syne", sans-serif;
+      --font-body: "IBM Plex Sans", sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      font-family: var(--font-body);
+      background:
+        radial-gradient(80% 50% at 50% -10%, rgba(61,224,197,0.2), transparent 55%),
+        linear-gradient(180deg, #0c1822, var(--bg));
+      min-height: 100vh;
+    }
+    .wrap { width: min(1100px, 92vw); margin: 0 auto; padding: 2.5rem 0 3rem; }
+    .brand {
+      font-family: var(--font-display);
+      font-size: clamp(2.6rem, 7vw, 4.8rem);
+      letter-spacing: -0.03em;
+      margin: 0;
+      line-height: 0.95;
+    }
+    .brand em { color: var(--accent); font-style: normal; }
+    .lede {
+      max-width: 34rem;
+      color: var(--muted);
+      font-size: 1.05rem;
+      line-height: 1.55;
+      margin: 1rem 0 2rem;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1rem;
+    }
+    .sku {
+      border: 1px solid rgba(61,224,197,0.2);
+      background: rgba(10,20,28,0.85);
+      padding: 1.25rem;
+      display: flex;
+      flex-direction: column;
+      min-height: 320px;
+    }
+    .sku .kind {
+      color: var(--gold);
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      font-size: 0.72rem;
+      font-weight: 600;
+    }
+    .sku h2 {
+      font-family: var(--font-display);
+      margin: 0.45rem 0;
+      font-size: 1.8rem;
+    }
+    .sku p { color: var(--muted); flex: 1; line-height: 1.45; }
+    .price {
+      font-family: var(--font-display);
+      font-size: 2rem;
+      color: var(--accent);
+      margin: 0.5rem 0 0.9rem;
+    }
+    .sku a {
+      display: inline-block;
+      text-decoration: none;
+      background: var(--accent);
+      color: #04201c;
+      font-weight: 700;
+      padding: 0.7rem 0.9rem;
+      text-align: center;
+    }
+    .nav { margin-top: 2rem; color: var(--muted); }
+    .nav a { color: var(--accent); }
+    @media (max-width: 860px) { .grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1 class="brand">BananaBread<br /><em>Premium</em></h1>
+    <p class="lede">Three highest-tier games forged from Sauerbraten assets — competitive arena, corridor action, and tactical siege — ready to ship and sell.</p>
+    <div class="grid">
+      <article class="sku">
+        <div class="kind">Competitive FPS</div>
+        <h2>Pulse Arena</h2>
+        <p>Ranked deathmatch with forged weapon roster, streak scoring, and live pulse telemetry.</p>
+        <div class="price">$29.99</div>
+        <a href="../../games/pulse-arena/index.html">Play / Buy</a>
+      </article>
+      <article class="sku">
+        <div class="kind">Corridor Action</div>
+        <h2>Rift Runner</h2>
+        <p>Endless fracture sprint. Lane-dodge, swap loadouts mid-run, bank distance before collapse.</p>
+        <div class="price">$24.99</div>
+        <a href="../../games/rift-runner/index.html">Play / Buy</a>
+      </article>
+      <article class="sku">
+        <div class="kind">Tactical Objective</div>
+        <h2>Siege Protocol</h2>
+        <p>Hold the vault. Role kits, wave escalation, integrity under fire — premium ops fantasy.</p>
+        <div class="price">$34.99</div>
+        <a href="../../games/siege-protocol/index.html">Play / Buy</a>
+      </article>
+    </div>
+    <p class="nav"><a href="index.html">← Project Manager</a> · Bundle $79.99 · SKU BB-PREMIUM-TRIO</p>
+  </div>
+</body>
+</html>

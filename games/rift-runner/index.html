@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Rift Runner — Premium</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/game.css" />
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <div class="brand">RIFT <span>RUNNER</span></div>
+      <div class="meta">
+        <div>SKU <strong>BB-RIFT-RUNNER-PREMIUM</strong></div>
+        <div>Kind <strong>Corridor Action</strong></div>
+        <div>Tier <strong>Highest</strong></div>
+      </div>
+    </header>
+    <div class="stage-wrap">
+      <canvas id="game"></canvas>
+      <div class="hud">
+        <div class="row">
+          <div class="stat">Combo <strong id="combo">0</strong></div>
+          <div class="big" id="distance">0m</div>
+          <div class="stat">HP <strong id="hp">100</strong></div>
+        </div>
+        <div class="row">
+          <div>
+            <div class="big" style="font-size:1.35rem" id="weaponName">SHOTGUN</div>
+            <div class="stat">Ammo <strong id="ammo">24</strong> · A/D lane · Space / Click fire · 1–7 swap</div>
+          </div>
+          <div class="stat">Score <strong id="score">0</strong></div>
+        </div>
+      </div>
+      <div class="overlay" id="overlay">
+        <div class="card">
+          <h1>RIFT RUNNER</h1>
+          <p>Premium endless corridor assault. Sprint the fracture, swap forged weapons mid-run, and bank distance before the rift collapses.</p>
+          <button class="cta" id="startBtn">BREACH RIFT</button>
+        </div>
+      </div>
+    </div>
+    <footer class="footer">
+      <span>BananaBread Premium Studio · Ship &amp; Sell</span>
+      <a href="../../studio/app/index.html">Project Manager · Pulse linked</a>
+    </footer>
+  </div>
+  <script src="../shared/engine.js"></script>
+  <script src="js/game.js"></script>
+</body>
+</html>

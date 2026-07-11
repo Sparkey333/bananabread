@@ -1,0 +1,8 @@
+node_modules/
+*.log
+.DS_Store
+data/runtime-state.json
+data/pulse/automation-report.json
+data/pulse/latest.json
+data/pulse/*.json
+!data/dmg-manifest.json

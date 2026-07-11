@@ -2,6 +2,17 @@
 The BananaBread Engine
 ======================
 
+Premium Studio (ship & sell)
+----------------------------
+This repo now includes **BananaBread Premium Studio**: three highest-tier games
+built on the Sauerbraten assets, plus a linked HTML project manager (health /
+pulse / automation) and a DMG desktop shell that stores their development.
+
+* Project manager: `studio/app/index.html` (or `node studio/scripts/serve.js`)
+* Games: `games/pulse-arena`, `games/rift-runner`, `games/siege-protocol`
+* Package: `node studio/scripts/package-studio.js` → `dist/studio-dmg/`
+* Details: [studio/README.md](studio/README.md)
+
 ---
 
 Notice
